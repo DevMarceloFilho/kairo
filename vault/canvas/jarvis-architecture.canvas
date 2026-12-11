@@ -1,0 +1,199 @@
+{
+ "nodes": [
+  {
+   "id": "group-0",
+   "type": "group",
+   "label": "Skills (carregadas sob demanda)",
+   "x": -640,
+   "y": 562,
+   "width": 1280,
+   "height": 170
+  },
+  {
+   "id": "user",
+   "type": "text",
+   "x": -130,
+   "y": 0,
+   "width": 260,
+   "height": 84,
+   "text": "**Você**\npedido em linguagem natural",
+   "color": "4"
+  },
+  {
+   "id": "brain",
+   "type": "text",
+   "x": -130,
+   "y": 204,
+   "width": 260,
+   "height": 84,
+   "text": "**CLAUDE.md**\npersona + regras de contexto",
+   "color": "6"
+  },
+  {
+   "id": "index",
+   "type": "text",
+   "x": -130,
+   "y": 408,
+   "width": 260,
+   "height": 84,
+   "text": "**skills_index.json**\nnome, gatilhos, 15 palavras",
+   "color": "6"
+  },
+  {
+   "id": "doc",
+   "type": "file",
+   "x": -610,
+   "y": 612,
+   "width": 260,
+   "height": 90,
+   "file": "skills/doc-compressor.md"
+  },
+  {
+   "id": "graph",
+   "type": "file",
+   "x": -290,
+   "y": 612,
+   "width": 260,
+   "height": 90,
+   "file": "skills/neural-graph-sync.md"
+  },
+  {
+   "id": "canvas",
+   "type": "file",
+   "x": 30,
+   "y": 612,
+   "width": 260,
+   "height": 90,
+   "file": "skills/visual-canvas.md"
+  },
+  {
+   "id": "hunter",
+   "type": "file",
+   "x": 350,
+   "y": 612,
+   "width": 260,
+   "height": 90,
+   "file": "skills/skill-hunter.md"
+  },
+  {
+   "id": "scripts",
+   "type": "text",
+   "x": -290,
+   "y": 822,
+   "width": 260,
+   "height": 84,
+   "text": "**Scripts Python**\nzero tokens do modelo",
+   "color": "3"
+  },
+  {
+   "id": "web",
+   "type": "text",
+   "x": 30,
+   "y": 822,
+   "width": 260,
+   "height": 84,
+   "text": "**Web**\nMCPs e skills novas",
+   "color": "2"
+  },
+  {
+   "id": "vault",
+   "type": "text",
+   "x": -130,
+   "y": 1026,
+   "width": 260,
+   "height": 84,
+   "text": "**Vault Obsidian**\nGraph View + Canvas",
+   "color": "5"
+  }
+ ],
+ "edges": [
+  {
+   "id": "e0",
+   "fromNode": "user",
+   "fromSide": "bottom",
+   "toNode": "brain",
+   "toSide": "top"
+  },
+  {
+   "id": "e1",
+   "fromNode": "brain",
+   "fromSide": "bottom",
+   "toNode": "index",
+   "toSide": "top",
+   "label": "1x por sessão"
+  },
+  {
+   "id": "e2",
+   "fromNode": "index",
+   "fromSide": "bottom",
+   "toNode": "doc",
+   "toSide": "top"
+  },
+  {
+   "id": "e3",
+   "fromNode": "index",
+   "fromSide": "bottom",
+   "toNode": "graph",
+   "toSide": "top"
+  },
+  {
+   "id": "e4",
+   "fromNode": "index",
+   "fromSide": "bottom",
+   "toNode": "canvas",
+   "toSide": "top"
+  },
+  {
+   "id": "e5",
+   "fromNode": "index",
+   "fromSide": "bottom",
+   "toNode": "hunter",
+   "toSide": "top"
+  },
+  {
+   "id": "e6",
+   "fromNode": "doc",
+   "fromSide": "bottom",
+   "toNode": "scripts",
+   "toSide": "top"
+  },
+  {
+   "id": "e7",
+   "fromNode": "graph",
+   "fromSide": "bottom",
+   "toNode": "scripts",
+   "toSide": "top"
+  },
+  {
+   "id": "e8",
+   "fromNode": "canvas",
+   "fromSide": "bottom",
+   "toNode": "scripts",
+   "toSide": "top"
+  },
+  {
+   "id": "e9",
+   "fromNode": "hunter",
+   "fromSide": "bottom",
+   "toNode": "web",
+   "toSide": "top",
+   "label": "pesquisa + aprovação"
+  },
+  {
+   "id": "e10",
+   "fromNode": "scripts",
+   "fromSide": "bottom",
+   "toNode": "vault",
+   "toSide": "top",
+   "label": "notas e .canvas"
+  },
+  {
+   "id": "e11",
+   "fromNode": "vault",
+   "fromSide": "top",
+   "toNode": "brain",
+   "toSide": "bottom",
+   "label": "memória barata"
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+- [Só narração](so-narracao.md) — vídeos narrados saem sem efeitos nem trilha, só a voz
+- [Mãos e pegada](maos-e-pegada.md) — mãos com poses e pegada real ao segurar objetos
+- [Formato dos Shorts](shorts-formato.md) — primeiro quadro com rosto+título, sem 'se inscreve' no meio, final com pergunta aberta + 2 opções na tela, placar real, sem "Parte N"
+- [Playbook viral](playbook-viral.md) — táticas comprovadas das transcrições; ler antes de roteiro/capa/postagem
+- [Traço em 3D](traco-3d.md) — estilo aprovado do vídeo longo (cartão 2D iluminado em mundo 3D), caminhos e comando de render
+- [Render fora do PC](render-fora-do-pc.md) — vídeo longo renderiza na nuvem/fora; o PC do usuário não aguenta Remotion

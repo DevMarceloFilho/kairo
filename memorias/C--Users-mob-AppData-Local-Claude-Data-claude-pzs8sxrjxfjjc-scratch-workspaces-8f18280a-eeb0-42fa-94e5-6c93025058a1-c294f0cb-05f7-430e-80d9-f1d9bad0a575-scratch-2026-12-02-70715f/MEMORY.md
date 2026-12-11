@@ -1,0 +1,1 @@
+- [FilmCraft CLI automation](filmcraft-cli-automation.md) — driving FilmCraft by CLI/bridge; no built-in whisper; CPU lacks AVX2

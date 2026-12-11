@@ -1,0 +1,1 @@
+- [Cyber Arise e PC do usuário](cyber-arise-pc-e-jogo.md) — diagnóstico de travamento, o que foi mudado, limitações (DXVK, launcher)

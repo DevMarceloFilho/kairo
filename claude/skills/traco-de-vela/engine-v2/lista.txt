@@ -1,0 +1,14 @@
+6	Rogue Waves - Creaking Door/DOORCreak_Wooden Door, Door Slams, Impacts, 3_RogueWaves_CreakingDoor.wav	8583720
+6	Rogue Waves - Creaking Door/DOORCreak_Wooden Door, Opening and Closing 09_RogueWaves_CreakingDoor.wav	5111968
+2	Jake Fielding - Squeaky Gates/DOORGate_Wooden Metal Hinge Creaks_Jake Fielding_Squeaky Gates.wav	5843586
+1	Bolt - Backyard Rain & Thunder - Suburban Rain Recordings/RAIN_Distant Thunder and Rain Long Thunderstorm C_BOLT_BackyardRain_UsiPro.wav	74750916
+1	Doex Studio - Qantum UI/UI_BACKGROUND_LOW_DarkDrone_01.wav	5717188
+2	Jake Fielding - Haunted Metal Vol.3 - Cinematic Tones & Textures/DSGNDron_Tense Metallic Tone, Cinematic, Eerie, Wail,_JF_Haunted Metal Vol 3_26.wav	7167018
+2	Jake Fielding - Haunted Metal Vol.1 - Cinematic Hits & Impacts/DSGNBoom_Cinematic Metallic Hit, Boom, Trailer, Sub_JF_Haunted Metal Vol 1_02.wav	5466928
+2	Jake Fielding - Haunted Metal Vol.2 - Cinematic Creaks & Risers/DSGNRise_Cinematic Metallic Riser, Trailer, Designed Eerie Wail_JF_Haunted Metal Vol 2_02.wav	12466460
+1	InMotionAudio - Sinister Textures 3/CLOCKTick_Clock53_InMotionAudio_SinisterTextures3.wav	6063652
+9	UberDuo - Inhale – Tanja – Character Playset/HMNBrth_Human, Adult, Female, Breathe, Growing Panic_UberDuo_INHL.wav	6337682
+2	InMotionAudio - Wood/WOODMvmt_FoleyMovement01_InMotionAudio_Wood.wav	1907954
+2	InMotionAudio - Wood/WOODFric_Scrapes09_InMotionAudio_Wood.wav	333498
+1	InMotionAudio - Mask Foley/FOLYMisc_FabricMask_Movement06_InMotionAudio_MaskFoley.wav	2815350
+2	Jake Fielding - Haunted Metal Vol.3 - Cinematic Tones & Textures/DSGNRise_Deep Metallic Rattle, Tense, Epic_JF_Haunted Metal Vol 3_07.wav	10343648

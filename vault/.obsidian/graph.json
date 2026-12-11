@@ -1,0 +1,20 @@
+{
+  "search": "-path:templates",
+  "showTags": false,
+  "showAttachments": true,
+  "showOrphans": true,
+  "showArrow": true,
+  "colorGroups": [
+    { "query": "tag:#hub", "color": { "a": 1, "rgb": 16777215 } },
+    { "query": "tag:#skill", "color": { "a": 1, "rgb": 5431378 } },
+    { "query": "tag:#project", "color": { "a": 1, "rgb": 5419488 } },
+    { "query": "tag:#decision", "color": { "a": 1, "rgb": 14725458 } },
+    { "query": "tag:#doc", "color": { "a": 1, "rgb": 11032055 } }
+  ],
+  "nodeSizeMultiplier": 1.3,
+  "lineSizeMultiplier": 1,
+  "centerStrength": 0.5,
+  "repelStrength": 12,
+  "linkStrength": 1,
+  "linkDistance": 180
+}
