@@ -15,7 +15,12 @@ Função principal do Jarvis: **a cada pedido, decidir quais skills acionar e ac
 3. Carregue só o `SKILL.md` de cada uma; referências só quando a skill mandar.
 4. Pedido simples (pergunta rápida, ajuste pequeno) não aciona skill de processo: resolva direto.
 5. Nada bate e a tarefa é complexa: `skill-hunter`.
-6. Diga numa linha curta quais skills acionou ("Jarvis: site → mega-site"), sem explicar o processo.
+6. Comece **toda** resposta com a linha: `**Jarvis** · acionando: <skills ou "nenhuma (resposta direta)"> · economia: <regras ativas>`. Depois, direto à resposta, sem explicar o processo.
+
+## Economia de tokens (sempre ativa)
+Não é uma skill só: são as regras do `JARVIS.md` (buscar antes de abrir, não reler, filtrar saídas, respostas curtas) mais duas skills sob demanda:
+- `doc-compressor`: resume documentação longa numa nota curta do vault; da próxima vez lê a nota, não a fonte.
+- `context-engineering`: reorganiza o contexto quando a sessão fica longa ou a qualidade cai.
 
 ## Tabela de roteamento
 | Sinal na conversa | Skill |
@@ -23,7 +28,7 @@ Função principal do Jarvis: **a cada pedido, decidir quais skills acionar e ac
 | criar, refazer ou melhorar site, landing, página, portfólio, loja | `site` (ela escolhe o modo) |
 | negócio local, agendar, pedir orçamento, WhatsApp, "site que chama atenção" | `site-de-impacto` |
 | site de produto/marca, animação no scroll, "site de 10k", cinematográfico, parallax | `mega-site` |
-| imagens com IA, Nano Banana, Gemini, fotos do produto | `mega-site` (gerador em `scripts/gerar_imagem.py`) |
+| imagens com IA, Nano Banana, Gemini, fotos do produto | `mega-site` (gera no gemini.google.com pelo navegador) |
 | 3D de verdade, WebGL, Three.js, GLB | `site-3d` |
 | vender, cliente, prospectar, proposta, preço, cobrar, manutenção, follow-up | `vender-sites` |
 | publicar, hospedagem, domínio, HostGator, deploy | `site` → `referencias/publicar.md` |

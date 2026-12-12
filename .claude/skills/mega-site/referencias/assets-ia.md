@@ -7,17 +7,15 @@
 - **Muse:** confirmar com o usuário para que ele usa antes de incluir no fluxo.
 - Alternativa de vídeo citada nos vídeos: Higgsfield (Seedance, Kling), pago por crédito. Só usar se o usuário assinar.
 
-## Gerar direto (Claude Code no PC)
-`scripts/gerar_imagem.py` chama o Nano Banana pela API do Gemini, sem dependências:
-```bash
-python <skill>/scripts/gerar_imagem.py --testar                       # confere a chave
-python <skill>/scripts/gerar_imagem.py --lote prompts.json            # gera tudo do roteiro
-python <skill>/scripts/gerar_imagem.py --prompt "..." --ref produto.jpg --proporcao 16:9 --saida banco-de-imagens/hero.png
-```
-- Chave: `GEMINI_API_KEY` no `.env` do projeto (pegue em aistudio.google.com/apikey) e `.env` no `.gitignore`. A API é cobrada à parte da assinatura do app Gemini.
-- `--modelo pro` (Nano Banana Pro, padrão, com busca no Google para achar o produto real) ou `--modelo flash` (Nano Banana 2, mais barato, para rascunho).
-- Fundo transparente: peça "fundo branco liso" e recorte depois (rembg/BiRefNet), ou "fundo verde chroma" se for vídeo.
-- Sessão na nuvem: a rede bloqueia a API. Entregue o `prompts.json` para o usuário gerar no app do Gemini e salvar em `banco-de-imagens/` com os nomes combinados.
+## Gerar pelo navegador (assinatura do usuário, sem API)
+Não use a API do Gemini: ela é cobrada à parte da assinatura. O caminho é o site do Gemini, logado na conta do usuário:
+1. Navegador conectado: Claude in Chrome (usa o Chrome já logado) ou o navegador do app desktop do Claude. Abra **uma aba nova** em gemini.google.com.
+2. Escolha a ferramenta de imagem / modelo Pro (Nano Banana Pro). Anexe as fotos reais de referência quando houver.
+3. Cole o prompt de **um** arquivo por vez (molde abaixo). Espere a imagem, confira contra a foto real.
+4. Baixe pelo botão de download do Gemini e mova para `banco-de-imagens/<nome-combinado>` (Claude Code no PC: da pasta Downloads; na nuvem: peça ao usuário para anexar).
+5. Repita para o próximo prompt; feche a aba no fim.
+
+Economia: gere primeiro só a imagem principal e aprove com o usuário antes das outras. Prefira ler a página como texto (`read_page`/`find`) e tirar print só quando precisar ver a imagem.
 
 ## Molde de prompt de imagem (um por arquivo)
 ```
