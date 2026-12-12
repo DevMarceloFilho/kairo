@@ -30,6 +30,11 @@ As skills ficam em `.claude/skills/` (no PC, também em `~/.claude/skills/`) e j
 ## Memória (vault)
 O vault fica em `vault/` na raiz do repositório (no PC, onde `jarvis.json` apontar). Ao concluir um projeto, tomar uma decisão de arquitetura ou criar uma skill, ative `neural-graph-sync`. Para lembrar de sessões passadas, busque no vault em vez de perguntar.
 
+## Serviços (são dois, separados)
+- **FixChat:** nota `vault/projects/FixChat.md`; detalhes em `memorias/fixchat/`.
+- **CRM Hub de Vendas** (Neogrid, Dynamics 365): nota `vault/projects/CRM Hub de Vendas.md`. Antes de qualquer chamado, leia `memorias/crm-hub-de-vendas/crm-fluxo-chamados.md` e `feedback-chamados-crm.md`.
+Leia só a pasta do serviço da tarefa; não misture os dois.
+
 ## Scripts
 Em `.claude/scripts/` (no PC, também em `~/.claude/scripts/`). Todos aceitam `--help`.
 

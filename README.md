@@ -22,7 +22,9 @@ Instale Git, Python e Claude Code, clone este repositório e rode:
 | `.claude/skills/` | 36 skills em 4 categorias: `site`, `processo`, `video`, `jarvis` (ver `skills_index.json`) |
 | `.claude/scripts/` | `update_index.py`, `sync_vault.py`, `make_canvas.py`, `install_global.py` |
 | `vault/` | Notas: projetos, decisões, docs resumidas, skills |
-| `memorias/` | Memórias antigas por projeto, só para consulta |
+| `memorias/fixchat/` | Referência do FixChat |
+| `memorias/crm-hub-de-vendas/` | Referência do CRM Hub de Vendas (chamados, fluxos, erros) |
+| `memorias/` (resto) | Memórias antigas de vídeo, só para consulta |
 | `vault-historico.md` | Edições do vault feitas por script |
 
 Skill de entrada para qualquer site: `site`. 3D em site: `site-3d` (antes eram 13 skills de Three.js).
