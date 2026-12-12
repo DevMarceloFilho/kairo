@@ -19,7 +19,7 @@ Instale Git, Python e Claude Code, clone este repositório e rode:
 | Pasta | Conteúdo |
 |---|---|
 | `.claude/JARVIS.md` | Persona e regras (foco em sites, economia de tokens) |
-| `.claude/skills/` | 36 skills em 4 categorias: `site`, `processo`, `video`, `jarvis` (ver `skills_index.json`) |
+| `.claude/skills/` | 39 skills em 4 categorias: `site`, `processo`, `video`, `jarvis` (ver `skills_index.json`) |
 | `.claude/scripts/` | `update_index.py`, `sync_vault.py`, `make_canvas.py`, `install_global.py` |
 | `vault/` | Notas: projetos, decisões, docs resumidas, skills |
 | `memorias/fixchat/` | Referência do FixChat |
@@ -27,6 +27,6 @@ Instale Git, Python e Claude Code, clone este repositório e rode:
 | `memorias/` (resto) | Memórias antigas de vídeo, só para consulta |
 | `vault-historico.md` | Edições do vault feitas por script |
 
-Skill de entrada para qualquer site: `site`. 3D em site: `site-3d` (antes eram 13 skills de Three.js).
+Skill de entrada para qualquer site: `site` (modos `site-de-impacto` e `mega-site`). Vender: `vender-sites`. 3D em WebGL: `site-3d`.
 
 Não há senhas nem tokens aqui: o login é refeito.

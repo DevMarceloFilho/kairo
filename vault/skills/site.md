@@ -12,3 +12,4 @@ Comando: `/site`
 
 ## Relacionados
 - [[_Skills]]
+- [[Dois modos de site - impacto e mega]]

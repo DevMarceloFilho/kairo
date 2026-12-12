@@ -25,3 +25,4 @@ Sistema pessoal sobre o Claude Code: skills sob demanda, memória em vault do Ob
 - [[Vault guarda só conhecimento]]
 - [[hypit - uso]]
 - [[Instalar skill hypit sem o executável]]
+- [[Dois modos de site - impacto e mega]]
