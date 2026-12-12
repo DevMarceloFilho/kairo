@@ -19,7 +19,7 @@ Instale Git, Python e Claude Code, clone este repositório e rode:
 | Pasta | Conteúdo |
 |---|---|
 | `.claude/JARVIS.md` | Persona e regras (foco em sites, economia de tokens) |
-| `.claude/skills/` | 39 skills em 4 categorias: `site`, `processo`, `video`, `jarvis` (ver `skills_index.json`) |
+| `.claude/skills/` | 40 skills em 4 categorias: `site`, `processo`, `video`, `jarvis` (ver `skills_index.json`) |
 | `.claude/scripts/` | `update_index.py`, `sync_vault.py`, `make_canvas.py`, `install_global.py` |
 | `vault/` | Notas: projetos, decisões, docs resumidas, skills |
 | `memorias/fixchat/` | Referência do FixChat |

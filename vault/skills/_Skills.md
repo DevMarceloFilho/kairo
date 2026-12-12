@@ -47,3 +47,4 @@ Capacidades do Jarvis. Cada nota espelha uma skill de `.claude/skills/`.
 - [[mega-site]]
 - [[site-de-impacto]]
 - [[vender-sites]]
+- [[jarvis]]

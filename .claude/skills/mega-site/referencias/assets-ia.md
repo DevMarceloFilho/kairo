@@ -7,7 +7,17 @@
 - **Muse:** confirmar com o usuário para que ele usa antes de incluir no fluxo.
 - Alternativa de vídeo citada nos vídeos: Higgsfield (Seedance, Kling), pago por crédito. Só usar se o usuário assinar.
 
-O Claude não gera imagem: ele **escreve os prompts**, o usuário gera e salva com o nome combinado em `banco-de-imagens/`, e o Claude encaixa. Se houver conector ou API configurada (chave no `.env`, nunca no código), o Claude pode chamar direto.
+## Gerar direto (Claude Code no PC)
+`scripts/gerar_imagem.py` chama o Nano Banana pela API do Gemini, sem dependências:
+```bash
+python <skill>/scripts/gerar_imagem.py --testar                       # confere a chave
+python <skill>/scripts/gerar_imagem.py --lote prompts.json            # gera tudo do roteiro
+python <skill>/scripts/gerar_imagem.py --prompt "..." --ref produto.jpg --proporcao 16:9 --saida banco-de-imagens/hero.png
+```
+- Chave: `GEMINI_API_KEY` no `.env` do projeto (pegue em aistudio.google.com/apikey) e `.env` no `.gitignore`. A API é cobrada à parte da assinatura do app Gemini.
+- `--modelo pro` (Nano Banana Pro, padrão, com busca no Google para achar o produto real) ou `--modelo flash` (Nano Banana 2, mais barato, para rascunho).
+- Fundo transparente: peça "fundo branco liso" e recorte depois (rembg/BiRefNet), ou "fundo verde chroma" se for vídeo.
+- Sessão na nuvem: a rede bloqueia a API. Entregue o `prompts.json` para o usuário gerar no app do Gemini e salvar em `banco-de-imagens/` com os nomes combinados.
 
 ## Molde de prompt de imagem (um por arquivo)
 ```

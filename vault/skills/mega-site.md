@@ -13,3 +13,4 @@ Comando: `/mega-site`
 ## Relacionados
 - [[_Skills]]
 - [[Dois modos de site - impacto e mega]]
+- [[Jarvis roteia skills em toda conversa]]

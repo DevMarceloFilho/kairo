@@ -26,3 +26,4 @@ Sistema pessoal sobre o Claude Code: skills sob demanda, memória em vault do Ob
 - [[hypit - uso]]
 - [[Instalar skill hypit sem o executável]]
 - [[Dois modos de site - impacto e mega]]
+- [[Jarvis roteia skills em toda conversa]]
