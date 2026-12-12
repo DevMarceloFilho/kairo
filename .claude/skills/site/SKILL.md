@@ -30,7 +30,7 @@ Pedido vago faz a IA derrapar e gastar dezenas de rodadas. Sempre registre, no `
 
 ## 4. Toda entrega passa por
 1. **Conferência com fotos:** `site-de-impacto/scripts/servir.mjs` + `verificar.mjs` (desktop, celular, movimento reduzido), olhando cada foto, em 2 voltas.
-2. **Segurança, SEO e LGPD:** `referencias/seguranca-seo.md`.
+2. **Segurança:** skill `blindagem-site` (nível B1/B2/B3, os 20 requisitos e `checar.sh` no site publicado). SEO e LGPD: `referencias/seguranca-seo.md`.
 3. **Desempenho:** Lighthouse mobile ≥ 90 nas quatro categorias (`performance-optimization` se não bater).
 4. **Publicação:** `referencias/publicar.md`. Publicar em produção do cliente exige o ok do usuário.
 

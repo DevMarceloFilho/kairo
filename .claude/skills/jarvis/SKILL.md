@@ -32,7 +32,8 @@ Não é uma skill só: são as regras do `JARVIS.md` (buscar antes de abrir, nã
 | 3D de verdade, WebGL, Three.js, GLB | `site-3d` |
 | vender, cliente, prospectar, proposta, preço, cobrar, manutenção, follow-up | `vender-sites` |
 | publicar, hospedagem, domínio, HostGator, deploy | `site` → `referencias/publicar.md` |
-| segurança, LGPD, SEO, Google | `site` → `referencias/seguranca-seo.md`; código sensível: `security-and-hardening` |
+| segurança, hacker, invasão, LGPD, backup, "à prova de hacking" | `blindagem-site` (todo site, antes de publicar); código de login/pagamento/API: + `security-and-hardening` |
+| SEO, aparecer no Google | `site` → `referencias/seguranca-seo.md` |
 | lento, Lighthouse, desempenho | `performance-optimization` |
 | testar no navegador, console, erro visual | `browser-testing-with-devtools` |
 | ideia vaga, "não sei o que quero" | `interview-me` ou `idea-refine` |

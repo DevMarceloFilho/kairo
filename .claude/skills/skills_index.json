@@ -1,5 +1,6 @@
 {"skills": [
   {"name": "api-and-interface-design", "categoria": "site", "triggers": [], "description": "Guides stable API and interface design. Use when designing APIs, module boundaries, or any …"},
+  {"name": "blindagem-site", "categoria": "site", "triggers": ["seguranca", "segurança", "hacker", "invasao", "invasão", "blindar", "prova de hacking", "owasp", "lgpd", "vazamento", "ataque", "senha", "login", "backup"], "description": "Portão de segurança de todo site antes de publicar e depois, com teste automático."},
   {"name": "browser-testing-with-devtools", "categoria": "site", "triggers": [], "description": "Tests in real browsers via Chrome DevTools MCP. Use when building or debugging anything …"},
   {"name": "frontend-ui-engineering", "categoria": "site", "triggers": [], "description": "Builds production-quality, accessible, responsive user-facing UIs. Use when building or modifying interfaces and pages, …"},
   {"name": "mega-site", "categoria": "site", "triggers": ["mega site", "site 10k", "site cinematografico", "scroll storytelling", "animacao no scroll", "produto girando", "site premium", "site de produto", "vitrine animada", "parallax"], "description": "Site cinematográfico de produto ou marca, contado pela rolagem, com imagens e vídeo de IA."},
