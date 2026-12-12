@@ -1,12 +1,30 @@
-# Jarvis (backup de 2026-12-11)
+# Jarvis
 
-Restaurar: instale Git, Python e Claude Code, clone este repositório e rode:
+Assistente pessoal sobre o Claude Code, focado em **sites** (landing pages, institucionais, portfólios, vitrines e lojas), com skills sob demanda, memória num vault do Obsidian e regras para gastar poucos tokens.
+
+## Usar na nuvem (Claude Code na web ou no celular)
+Abra uma sessão em claude.ai/code com este repositório. O Claude Code lê sozinho:
+- `CLAUDE.md` → importa a persona `.claude/JARVIS.md`
+- `.claude/skills/` → as skills
+- `.claude/settings.json` → os plugins (gsap-skills e animation-skills)
+
+O vault fica em `vault/`. Para guardar notas novas de uma sessão na nuvem, peça para o Jarvis fazer commit e push.
+
+## Usar no PC (Windows)
+Instale Git, Python e Claude Code, clone este repositório e rode:
 
     powershell -ExecutionPolicy Bypass -File restaurar.ps1
 
-- `claude/`: persona (JARVIS.md), instruções, configurações, skills e scripts
-- `vault/`: notas. O vault original já não existia no PC; foi reconstruído pelo histórico das sessões
-- `vault-historico.md`: edições do vault feitas por script, que podem não estar nas notas
-- `memorias/`: memórias por projeto, para consulta (o restaurador não as instala)
+## Estrutura
+| Pasta | Conteúdo |
+|---|---|
+| `.claude/JARVIS.md` | Persona e regras (foco em sites, economia de tokens) |
+| `.claude/skills/` | 36 skills em 4 categorias: `site`, `processo`, `video`, `jarvis` (ver `skills_index.json`) |
+| `.claude/scripts/` | `update_index.py`, `sync_vault.py`, `make_canvas.py`, `install_global.py` |
+| `vault/` | Notas: projetos, decisões, docs resumidas, skills |
+| `memorias/` | Memórias antigas por projeto, só para consulta |
+| `vault-historico.md` | Edições do vault feitas por script |
 
-Os plugins godot-prompter, gsap-skills e animation-skills estão em `claude/settings.json` e são baixados de novo. Não há senhas nem tokens aqui: o login é refeito.
+Skill de entrada para qualquer site: `site`. 3D em site: `site-3d` (antes eram 13 skills de Three.js).
+
+Não há senhas nem tokens aqui: o login é refeito.

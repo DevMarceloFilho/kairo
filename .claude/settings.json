@@ -1,0 +1,24 @@
+{
+  "enableWorkflows": true,
+  "enabledPlugins": {
+    "gsap-skills@gsap-skills": true,
+    "animation-skills@claude-animation-skills": true
+  },
+  "extraKnownMarketplaces": {
+    "gsap-skills": {
+      "source": {
+        "source": "github",
+        "repo": "greensock/gsap-skills"
+      }
+    },
+    "claude-animation-skills": {
+      "source": {
+        "source": "github",
+        "repo": "artemnovitckii/claude-animation-skills"
+      }
+    }
+  },
+  "autoUpdatesChannel": "latest",
+  "theme": "dark",
+  "agentPushNotifEnabled": true
+}

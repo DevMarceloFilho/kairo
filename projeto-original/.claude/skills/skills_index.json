@@ -1,6 +1,0 @@
-{"skills": [
-  {"name": "doc-compressor", "triggers": ["/doc-compressor", "resumir doc", "comprimir documentação", "documentação longa", "ler docs", "nota atômica"], "description": "Resume documentações longas em notas atômicas curtas no vault."},
-  {"name": "neural-graph-sync", "triggers": ["/neural-graph-sync", "registrar decisão", "registrar projeto", "nova skill", "atualizar grafo", "rede neural", "memória", "obsidian"], "description": "Registra projetos, decisões e skills no vault com wiki-links bidirecionais."},
-  {"name": "skill-hunter", "triggers": ["/skill-hunter", "falta ferramenta", "sem skill adequada", "procurar mcp", "procurar skill", "instalar mcp", "nova capacidade"], "description": "Pesquisa servidores MCP e skills na web, resume e pede aprovação antes de instalar."},
-  {"name": "visual-canvas", "triggers": ["/visual-canvas", "canvas", "fluxograma", "diagrama", "mapa mental", "desenhar arquitetura", "quadro visual"], "description": "Gera arquivos .canvas do Obsidian para fluxogramas, arquiteturas e mapas mentais."}
-]}

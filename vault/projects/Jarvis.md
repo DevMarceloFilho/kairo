@@ -23,6 +23,5 @@ Sistema pessoal sobre o Claude Code: skills sob demanda, memória em vault do Ob
 - [[Índice de skills derivado do frontmatter]]
 - [[Consultar o índice uma vez por sessão]]
 - [[Vault guarda só conhecimento]]
-- [[Heptalon]]
 - [[hypit - uso]]
 - [[Instalar skill hypit sem o executável]]

@@ -7,7 +7,6 @@ tags: [hub]
 ## Relacionados
 - [[00-Home]]
 - [[Jarvis]]
-- [[Heptalon]]
 - [[Portfolio Dev]]
 - [[Vitrine Orbe One]]
 - [[Prisma League Discord]]

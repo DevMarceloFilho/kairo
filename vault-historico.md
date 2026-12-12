@@ -6,7 +6,7 @@
 cat > "$TEMP/claude/7fdd0e2cb76212f7/56db6435-5a0d-4a0a-81fe-30fb04a1bfce/scratchpad/fill_vault.py" <<'EOF'
 import sys
 from pathlib import Path
-V = Path(r"C:\Jogos\Cyber Arise\Documents\Jarvis\vault")
+V = Path(r"%USERPROFILE%\Jarvis\vault")
 D = {
  "decisions/Modelo do celular feito por script no Blender.md": (
   "O usuário pediu celular realista, não um 3D feio. Não há modelo genérico gratuito de qualidade, e de marca real não pode.",
@@ -53,7 +53,7 @@ t = t.replace("# Luzes diretas em vez de PMREM na vitrine\n", "# Luzes diretas e
 old.write_text(t, encoding="utf-8")
 print("ok")
 EOF
-python -I "$TEMP/claude/7fdd0e2cb76212f7/56db6435-5a0d-4a0a-81fe-30fb04a1bfce/scratchpad/fill_vault.py" && grep -c "^- \[\[" "/c/Jogos/Cyber Arise/Documents/Jarvis/vault/projects/Vitrine Orbe One.md" && sed -n '/## Contexto/,/## Relacionados/p' "/c/Jogos/Cyber Arise/Documents/Jarvis/vault/decisions/Ativar o Pages depois do primeiro push.md"
+python -I "$TEMP/claude/7fdd0e2cb76212f7/56db6435-5a0d-4a0a-81fe-30fb04a1bfce/scratchpad/fill_vault.py" && grep -c "^- \[\[" "~/Jarvis/vault/projects/Vitrine Orbe One.md" && sed -n '/## Contexto/,/## Relacionados/p' "~/Jarvis/vault/decisions/Ativar o Pages depois do primeiro push.md"
 ````
 
 ## 2026-11-19T17:03
@@ -61,7 +61,7 @@ python -I "$TEMP/claude/7fdd0e2cb76212f7/56db6435-5a0d-4a0a-81fe-30fb04a1bfce/sc
 ````
 cd ~ && python ~/.claude/scripts/sync_vault.py note --type decision --title "Ambiente PMREM pré-calculado na vitrine" --tags threejs,performance,webgl,lighthouse --links "Vitrine Orbe One,HDRI pequeno carregado antes do compile na vitrine" --body "O PMREM é gerado uma vez por scripts/bake-environment.mjs (Chromium) e gravado num .hdr; o site carrega como CompressedCubeTexture com isPMREMTexture, sem PMREMGenerator. O stage só renderiza depois do compileAsync." 2>&1 | tail -1; python - <<'EOF'
 from pathlib import Path
-V = Path(r"C:\Jogos\Cyber Arise\Documents\Jarvis\vault")
+V = Path(r"%USERPROFILE%\Jarvis\vault")
 p = V / "decisions/Ambiente PMREM pré-calculado na vitrine.md"; t = p.read_text(encoding="utf-8")
 t = t.replace("## Contexto\n\n", "## Contexto\nLighthouse desktop 69–75 com Chrome frio: PMREM síncrono (~0,9 s) e um render durante o compileAsync que usava programas incompletos (getProgramInfoLog bloqueava ~0,5 s).\n\n", 1)
 t = t.replace("## Alternativas\n\n", "## Alternativas\n- 3D só na 1ª interação também no desktop: esconde, não resolve.\n- Guardar os níveis em 256 px: 1 MB com gzip.\n\n", 1)
@@ -82,7 +82,7 @@ EOF
 ````
 cd ~ && python ~/.claude/scripts/sync_vault.py note --type decision --title "Gravações em WebP animado na lista de projetos" --tags portfolio,frontend,acessibilidade,performance --links "Portfolio Dev,Direção editorial premium nos dois sites" --body "Cada projeto mostra um WebP animado do site publicado em uso, gravado por scripts/record-demos.mjs (screencast do CDP + sharp); baixa e toca só quando visível, com botão de pausar." 2>&1 | tail -1; python - <<'EOF'
 from pathlib import Path
-V = Path(r"C:\Jogos\Cyber Arise\Documents\Jarvis\vault")
+V = Path(r"%USERPROFILE%\Jarvis\vault")
 p = V / "decisions/Gravações em WebP animado na lista de projetos.md"; t = p.read_text(encoding="utf-8")
 t = t.replace("## Contexto\n\n", "## Contexto\nO usuário pediu GIFs mostrando as telas. Sem ffmpeg na máquina (instalar exige aprovação); o sharp já vem com o Astro.\n\n", 1)
 t = t.replace("## Alternativas\n\n", "## Alternativas\n- GIF: 5–10× maior.\n- Vídeo MP4: precisa de ffmpeg; o Chromium do Playwright não codifica H.264.\n- Prévia seguindo o cursor: invisível no toque (removida).\n\n", 1)
@@ -105,5 +105,5 @@ t = p.read_text(encoding='utf-8')
 row = "| hypit | Skill (71 arquivos de texto, sem hooks/MCP/scripts) | Dirigir e produzir vídeo: clonar referência, mídia gerada, componentes SVML, legendas | github.com/hypit-ai/hypit (commit e4abc8b, 2026-11-25; licença Apache-2.0 modificada) | instalado 2026-11-27, ~/.claude/skills/hypit (cópia manual; frontmatter com triggers e descrição curta); executável @hypit/hypit, contas e serviços pagos NÃO instalados |\n"
 p.write_text(t.rstrip('\n') + '\n' + row, encoding='utf-8')
 EOF
-tail -n 1 skills/skill-hunter/candidates.md | cut -c1-80; V="C:/Jogos/Cyber Arise/Documents/Jarvis/vault"; cat "$V/docs/hypit - uso.md"; echo ----; cat "$V/decisions/Instalar skill hypit sem o executável.md"
+tail -n 1 skills/skill-hunter/candidates.md | cut -c1-80; V="~/Jarvis/vault"; cat "$V/docs/hypit - uso.md"; echo ----; cat "$V/decisions/Instalar skill hypit sem o executável.md"
 ````
