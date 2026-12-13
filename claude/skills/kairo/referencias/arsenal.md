@@ -8,6 +8,10 @@ Instalação: `npx skills add <repo>` (skills) ou config de MCP (MCPs).
 | Design | todo site antes de entregar: tirar a "cara de IA" | Taste (`Leonxlnx/taste-skill`), Impeccable (`pbakaus/impeccable`) |
 | Design | escolher paleta, fonte e padrão de UI por nicho | UI UX Pro Max (`nextlevelbuilder/ui-ux-pro-max-skill`) |
 | Cores | teoria a fundo: espaços de cor, APCA, gradientes, nomes | Color Expert (`meodai/skill.color-expert`) |
+| Design | polimento de UI e animação (já instaladas: emil-design-eng e mais 6) | Emil Kowalski Skills (`emilkowalski/skills`, MIT) |
+| Design | ler o layout do Figma do cliente e gerar código fiel | Conector Figma (MCP oficial, conectar no claude.ai) |
+| Animação web | timeline visual pra animar 3D e elementos do site | Theatre.js (`theatre-js/theatre`) |
+| Animação web | logos, ícones e diagramas SVG animados, leve | SVG.js (`svgdotjs/svg.js`) |
 | Qualidade | abrir o site, clicar, tirar print, testar celular | Playwright MCP (`microsoft/playwright-mcp`) |
 | Clientes | lista de negócios locais sem site ou com site ruim | Google Maps Scraper Kit (`Mahanalcoach/google-maps-scraper-kit`) |
 | Clientes | oferta irresistível, preço, garantia | Hormozi Skills (`alexsmedile/hormozi-skills`) |
@@ -38,3 +42,16 @@ Listas de "departamentos" com repositórios trocados (ex.: "UI/UX Pro Max" apont
 
 ## Alternativas grátis a assinaturas (procure "<nome> open source" no GitHub antes de assinar)
 Notion → AppFlowy · Asana → OpenProject · Calendly → Cal.com · Intercom → Chatwoot · Loom → Cap · ElevenLabs → VoiceStudio · Wispr Flow → OpenWhispr · pesquisa de SEO → OpenSEO
+
+## Ferramentas de vídeo e ativos (programas de computador, grátis, open source)
+Não entram no site direto: servem pra produzir ativos (vídeo, sprite, partícula) e os vídeos do usuário.
+| Programa | Pra quê | Repo |
+|---|---|---|
+| Friction | animar logo, texto e formas (exportar vídeo/sequência pro site) | `friction2d/friction` |
+| Synfig Studio | personagem 2D com esqueleto (mascote andando) | `synfig/synfig` |
+| OpenToonz | desenho animado 2D (versão usada pelo Studio Ghibli) | `opentoonz/opentoonz` |
+| Pencil2D | cartoon quadro a quadro, simples | `pencil2d/pencil` |
+| Effekseer | partículas: fogo, faísca, brilho, magia | `effekseer/Effekseer` |
+| Natron | composição tipo After Effects/Nuke, tela verde | `NatronGitHub/Natron` |
+| FreeMoCap | captura de movimento com câmera comum → 3D | `freemocap/freemocap` |
+| OpenVDB | fumaça/fogo volumétrico de cinema (pesado; uso avançado) | `AcademySoftwareFoundation/openvdb` |
