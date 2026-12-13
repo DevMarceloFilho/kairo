@@ -6,7 +6,7 @@ date: 2026-12-12
 ---
 # FixChat
 
-Serviço interno da empresa, separado do CRM. Distribuído pelo Slack: o usuário posta o zip e o texto de distribuir/; o Jarvis nunca envia em nome dele. Referência completa: memorias/fixchat/.
+Serviço interno da empresa, separado do CRM. Distribuído pelo Slack: o usuário posta o zip e o texto de distribuir/; o Kairo nunca envia em nome dele. Referência completa: memorias/fixchat/.
 
 ## Objetivo
 

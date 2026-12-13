@@ -6,7 +6,7 @@ date: 2026-11-27
 ---
 # Regras de qualidade para animacao 3D
 
-Nada atravessa nada, texturas bonitas, tudo simetrico, revisar e mandar prints. Checklist e lista de erros do video do Davi: ~/.claude/animacao-qualidade.md. Regra resumida adicionada em ~/.claude/JARVIS.md (copia anterior em JARVIS.md.bak).
+Nada atravessa nada, texturas bonitas, tudo simetrico, revisar e mandar prints. Checklist e lista de erros do video do Davi: ~/.claude/animacao-qualidade.md. Regra resumida adicionada em ~/.claude/KAIRO.md (copia anterior em JARVIS.md.bak).
 
 ## Contexto
 

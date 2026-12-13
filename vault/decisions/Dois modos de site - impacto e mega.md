@@ -16,7 +16,7 @@ Site de negócio local que precisa de ação rápida usa site-de-impacto (págin
 
 ## Relacionados
 - [[_Decisions]]
-- [[Jarvis]]
+- [[Kairo]]
 - [[site]]
 - [[site-de-impacto]]
 - [[mega-site]]

@@ -16,4 +16,4 @@ O índice é lido na primeira tarefa da sessão, não antes de cada ação.
 
 ## Relacionados
 - [[_Decisions]]
-- [[Jarvis]]
+- [[Kairo]]

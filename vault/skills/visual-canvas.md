@@ -12,4 +12,4 @@ Comando: `/visual-canvas`
 
 ## Relacionados
 - [[_Skills]]
-- [[Jarvis]]
+- [[Kairo]]

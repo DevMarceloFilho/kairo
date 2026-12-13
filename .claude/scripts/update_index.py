@@ -6,7 +6,7 @@ Uso:
   python update_index.py --check    # sai com 1 se o índice estiver desatualizado
   python update_index.py --hook     # modo hook: lê o evento em stdin, só age em SKILL.md
 
-Skills gerenciadas pelo Jarvis (com campo `triggers`) são rejeitadas se a
+Skills gerenciadas pelo Kairo (com campo `triggers`) são rejeitadas se a
 descrição passar de 15 palavras. Skills de terceiros (sem `triggers`) entram
 no índice com a descrição cortada em 15 palavras.
 """
@@ -16,7 +16,7 @@ import sys
 from pathlib import Path
 
 MAX_WORDS = 15
-ORDEM = {"site": 0, "processo": 1, "video": 2, "jarvis": 3}
+ORDEM = {"site": 0, "processo": 1, "video": 2, "kairo": 3}
 CLAUDE_DIR = Path(__file__).resolve().parent.parent
 
 

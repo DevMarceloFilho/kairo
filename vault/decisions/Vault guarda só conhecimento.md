@@ -16,5 +16,5 @@ Skills e scripts ficam em .claude/; o vault recebe notas-espelho curtas.
 
 ## Relacionados
 - [[_Decisions]]
-- [[Jarvis]]
+- [[Kairo]]
 - [[neural-graph-sync]]

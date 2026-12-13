@@ -1,7 +1,7 @@
 ---
 name: context7-skills
 description: Use when managing Context7 CLI skills with npx ctx7 (search, install, list, remove, info).
-categoria: jarvis
+categoria: kairo
 ---
 
 # Context7 Skills

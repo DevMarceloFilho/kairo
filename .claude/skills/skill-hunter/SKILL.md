@@ -2,7 +2,7 @@
 name: skill-hunter
 description: Pesquisa servidores MCP e skills na web, resume e pede aprovação antes de instalar.
 triggers: /skill-hunter, falta ferramenta, sem skill adequada, procurar mcp, procurar skill, instalar mcp, nova capacidade
-categoria: jarvis
+categoria: kairo
 ---
 # skill-hunter
 

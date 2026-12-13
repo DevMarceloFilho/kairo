@@ -26,7 +26,7 @@ github.com/hypit-ai/hypit, `skills/hypit/references/environment/distribution.md`
 
 ## Relacionados
 - [[_Docs]]
-- [[Jarvis]]
+- [[Kairo]]
 - [[Instalar skill hypit sem o executável]]
 - [[Instalar executavel Hypit 0.3.5]]
 - [[Terror do apagao - clone de formato com historia nova]]

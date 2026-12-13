@@ -6,7 +6,7 @@ tags: [hub]
 
 ## Relacionados
 - [[00-Home]]
-- [[Jarvis]]
+- [[Kairo]]
 - [[Portfolio Dev]]
 - [[Vitrine Orbe One]]
 - [[Central Dark]]

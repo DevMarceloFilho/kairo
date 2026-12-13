@@ -1,1 +1,1 @@
-@.claude/JARVIS.md
+@.claude/KAIRO.md

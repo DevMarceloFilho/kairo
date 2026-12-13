@@ -12,4 +12,4 @@ Comando: `/doc-compressor`
 
 ## Relacionados
 - [[_Skills]]
-- [[Jarvis]]
+- [[Kairo]]

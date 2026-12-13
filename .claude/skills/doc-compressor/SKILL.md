@@ -2,7 +2,7 @@
 name: doc-compressor
 description: Resume documentações longas em notas atômicas curtas no vault.
 triggers: /doc-compressor, resumir doc, comprimir documentação, documentação longa, ler docs, nota atômica
-categoria: jarvis
+categoria: kairo
 ---
 # doc-compressor
 

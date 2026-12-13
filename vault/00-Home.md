@@ -2,15 +2,15 @@
 type: hub
 tags: [hub]
 ---
-# Jarvis
+# Kairo
 
 Nó central da rede neural. Abra o Graph View (`Ctrl+G`) para ver tudo ligado.
 
 ## Mapas
 - [[_Projects]] — projetos
 - [[_Decisions]] — decisões de arquitetura
-- [[_Skills]] — capacidades do Jarvis
+- [[_Skills]] — capacidades do Kairo
 - [[_Docs]] — documentações resumidas
 
 ## Quadros
-- [[jarvis-architecture.canvas|Arquitetura do Jarvis]]
+- [[kairo-architecture.canvas|Arquitetura do Kairo]]

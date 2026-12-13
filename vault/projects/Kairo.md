@@ -1,10 +1,10 @@
 ---
 type: project
-tags: [project, jarvis, claude-code]
+tags: [project, kairo, claude-code]
 status: active
 date: 2026-11-13
 ---
-# Jarvis
+# Kairo
 
 Sistema pessoal sobre o Claude Code: skills sob demanda, memória em vault do Obsidian e scripts que poupam tokens.
 
@@ -26,5 +26,5 @@ Sistema pessoal sobre o Claude Code: skills sob demanda, memória em vault do Ob
 - [[hypit - uso]]
 - [[Instalar skill hypit sem o executável]]
 - [[Dois modos de site - impacto e mega]]
-- [[Jarvis roteia skills em toda conversa]]
+- [[Kairo roteia skills em toda conversa]]
 - [[Portfolio Par Studio]]

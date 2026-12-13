@@ -12,5 +12,5 @@ Comando: `/neural-graph-sync`
 
 ## Relacionados
 - [[_Skills]]
-- [[Jarvis]]
+- [[Kairo]]
 - [[Vault guarda só conhecimento]]

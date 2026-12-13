@@ -10,7 +10,7 @@ Uso:
       a nota aponta para o hub e para cada --links, e cada um aponta de volta.
 
 Tipos: project, decision, doc. O vault é resolvido nesta ordem: --vault,
-variável JARVIS_VAULT, .claude/jarvis.json ({"vault": "..."}), ./vault.
+variável KAIRO_VAULT, .claude/kairo.json ({"vault": "..."}), ./vault.
 """
 import argparse
 import datetime
@@ -33,9 +33,10 @@ TYPES = {
 def resolve_vault(arg=None):
     if arg:
         return Path(arg)
-    if os.environ.get("JARVIS_VAULT"):
-        return Path(os.environ["JARVIS_VAULT"])
-    config = CLAUDE_DIR / "jarvis.json"
+    for var in ("KAIRO_VAULT", "JARVIS_VAULT"):  # JARVIS_VAULT: nome antigo
+        if os.environ.get(var):
+            return Path(os.environ[var])
+    config = CLAUDE_DIR / "kairo.json"
     if config.exists():
         vault = json.loads(config.read_text(encoding="utf-8")).get("vault")
         if vault:

@@ -1,4 +1,4 @@
-/* Efeitos Jarvis — biblioteca própria, JS puro, sem dependências.
+/* Efeitos Kairo — biblioteca própria, JS puro, sem dependências.
  * Todos respeitam "reduzir movimento" e deixam o conteúdo visível sem JS.
  * Uso: <script type="module"> import { aurora } from "./efeitos.js"; aurora(canvas); </script>
  */

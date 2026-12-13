@@ -16,4 +16,4 @@ O skills_index.json é gerado pelo update_index.py a partir dos SKILL.md; nunca 
 
 ## Relacionados
 - [[_Decisions]]
-- [[Jarvis]]
+- [[Kairo]]

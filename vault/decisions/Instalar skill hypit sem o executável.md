@@ -19,6 +19,6 @@ Atualização manual. Descrição encurtada e `triggers` adicionados. Licença A
 
 ## Relacionados
 - [[_Decisions]]
-- [[Jarvis]]
+- [[Kairo]]
 - [[hypit]]
 - [[hypit - uso]]

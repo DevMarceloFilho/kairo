@@ -12,4 +12,4 @@ Comando: `/skill-hunter`
 
 ## Relacionados
 - [[_Skills]]
-- [[Jarvis]]
+- [[Kairo]]

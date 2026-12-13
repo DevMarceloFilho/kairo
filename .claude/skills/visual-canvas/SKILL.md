@@ -2,7 +2,7 @@
 name: visual-canvas
 description: Gera arquivos .canvas do Obsidian para fluxogramas, arquiteturas e mapas mentais.
 triggers: /visual-canvas, canvas, fluxograma, diagrama, mapa mental, desenhar arquitetura, quadro visual
-categoria: jarvis
+categoria: kairo
 ---
 # visual-canvas
 

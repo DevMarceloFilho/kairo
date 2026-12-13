@@ -2,7 +2,7 @@
 name: neural-graph-sync
 description: Registra projetos, decisões e skills no vault com wiki-links bidirecionais.
 triggers: /neural-graph-sync, registrar decisão, registrar projeto, nova skill, atualizar grafo, rede neural, memória, obsidian
-categoria: jarvis
+categoria: kairo
 ---
 # neural-graph-sync
 

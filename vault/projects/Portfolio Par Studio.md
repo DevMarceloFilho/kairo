@@ -16,6 +16,6 @@ Portfólio da dupla (Par Studio · dev, dados e QA) para o 99Freelas. Parte do u
 
 ## Relacionados
 - [[_Projects]]
-- [[Jarvis]]
+- [[Kairo]]
 - [[site]]
 - [[blindagem-site]]
