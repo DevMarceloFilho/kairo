@@ -1,6 +1,6 @@
 ---
 name: estudo-de-cores
-description: Estudo de cores de um site ou marca. Escolhe a paleta pelo negócio (psicologia e nicho), distribui na regra 60-30-10, gera as escalas e confere contraste no claro e no escuro.
+description: Estudo de cores de site ou marca: paleta pelo negócio, 60-30-10, escalas e contraste.
 triggers: [cor, cores, paleta, estudo de cores, cor da marca, cor do botão, tema escuro, contraste, identidade visual]
 ---
 

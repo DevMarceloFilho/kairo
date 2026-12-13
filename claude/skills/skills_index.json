@@ -14,6 +14,7 @@
   {"name": "doc-compressor", "triggers": ["/doc-compressor", "resumir doc", "comprimir documentação", "documentação longa", "ler docs", "nota atômica"], "description": "Resume documentações longas em notas atômicas curtas no vault."},
   {"name": "documentation-and-adrs", "triggers": [], "description": "Records decisions and documentation. Use when you need to document an architecture decision (ADR) …"},
   {"name": "doubt-driven-development", "triggers": [], "description": "Subjects every non-trivial decision to a fresh-context adversarial review before it stands. Use when …"},
+  {"name": "estudo-de-cores", "triggers": ["cor", "cores", "paleta", "estudo de cores", "cor da marca", "cor do botão", "tema escuro", "contraste", "identidade visual"], "description": "Estudo de cores de site ou marca: paleta pelo negócio, 60-30-10, escalas e contraste."},
   {"name": "frontend-ui-engineering", "triggers": [], "description": "Builds production-quality, accessible, responsive user-facing UIs. Use when building or modifying interfaces and pages, …"},
   {"name": "git-workflow-and-versioning", "triggers": [], "description": "Structures git workflow practices. Use when making any code change. Use when committing, branching, …"},
   {"name": "graphite", "triggers": [], "description": "Drive the Graphite CLI (`gt`) for stacked pull-request workflows. Use when the user works …"},
