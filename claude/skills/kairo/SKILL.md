@@ -41,6 +41,8 @@ Não é uma skill só: são as regras do `KAIRO.md` (buscar antes de abrir, não
 | SEO, aparecer no Google ou no ChatGPT | `site` → `referencias/seguranca-seo.md` + Arsenal (SEO) |
 | lista de clientes, Google Maps, leads | `vender-sites` + Arsenal (Clientes) |
 | "cara de IA", visual genérico, texto robótico | `site` → `referencias/anti-cara-de-ia.md` + Arsenal (Design / Humanizer) |
+| animação, microinteração, menu, sidebar, UX, "feedback", botão, transição | `site` → `referencias/ux-motion.md` (obrigatório em TODO site) |
+| site nível Higgsfield/Scrolltide/MotionSites, 3D, objeto que se transforma | `mega-site` → `referencias/metodo-sites-premium.md` (ativos primeiro, PROMPT-SITE.md exato, um objeto atravessando a página) |
 | página de venda, curso, lançamento, infoproduto | `site-de-impacto` + `frontend-design` + `estudo-de-cores` + portão `referencias/anti-cara-de-ia.md` (obrigatório) |
 | referência, inspiração, "sem ideia", ver sites do nicho, hero animado | `site` → `referencias/inspiracao.md` (Land-book, Dribbble, MotionSites) |
 | cores, paleta, estudo de cores, cor da marca, contraste, tema escuro | `estudo-de-cores` (+ `color-palette` para escalas) |
