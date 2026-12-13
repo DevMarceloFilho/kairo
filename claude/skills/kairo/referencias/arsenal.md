@@ -19,6 +19,10 @@ Instalação: `npx skills add <repo>` (skills) ou config de MCP (MCPs).
 | Marketing | tirar o cheiro de IA do texto | Humanizer (`blader/humanizer`) |
 | Economia | respostas curtas, limite durando mais | Caveman (`JuliusBrussee/caveman`) |
 | Economia | planejar e testar antes de codar (projeto grande) | Superpowers (`obra/superpowers`) |
+| Economia | menos código pro mesmo resultado (site leve, menos tokens) | Ponytail (`DietrichGebert/ponytail`) |
+| Economia | pensar antes de codar, mudança mínima, sem enfeite | Karpathy Skills (`multica-ai/andrej-karpathy-skills`) |
+| Economia | mapear um projeto grande pra perguntar sem abrir tudo | Graphify (`Graphify-Labs/graphify`) |
+| Código | TypeScript e fluxo de dev bem feito | Matt Pocock Skills (`mattpocock/skills`) |
 | Economia | lembrar da sessão anterior | Claude-Mem (`thedotmack/claude-mem`) |
 
 ## Encaixe nas skills
@@ -26,6 +30,8 @@ Instalação: `npx skills add <repo>` (skills) ou config de MCP (MCPs).
 - `vender-sites`: Maps Scraper (lista) → Hormozi (oferta) → Cold Outreach (mensagem).
 - SEO e copy de qualquer site: Claude SEO, GEO-SEO, Marketing Skills, Humanizer.
 - Caveman junto com as regras de economia; Superpowers só em projeto grande.
+
+Já instaladas no repo: as skills de processo do `addyosmani/agent-skills` (spec, planning, review, debugging etc.). Não reinstalar.
 
 ## Não usar
 Listas de "departamentos" com repositórios trocados (ex.: "UI/UX Pro Max" apontando para `vercel/vaul`). Se o repo não bate com o nome, ignore.
