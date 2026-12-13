@@ -5,6 +5,7 @@
   {"name": "ci-cd-and-automation", "triggers": [], "description": "Automates CI/CD pipeline setup. Use when setting up or modifying build and deployment pipelines. …"},
   {"name": "code-review-and-quality", "triggers": [], "description": "Conducts multi-axis code review. Use before merging any change. Use when reviewing code written …"},
   {"name": "code-simplification", "triggers": [], "description": "Simplifies code for clarity. Use when refactoring code for clarity without changing behavior. Use …"},
+  {"name": "color-palette", "triggers": [], "description": "Generate complete, accessible colour palettes from a single brand hex. Produces 11-shade scale (50-950), …"},
   {"name": "constraint-driven-development", "triggers": [], "description": "Establishes a project's quality bar as a written contract and stops agents quietly lowering …"},
   {"name": "context-engineering", "triggers": [], "description": "Optimizes agent context setup. Use when starting a new session, when agent output quality …"},
   {"name": "context7-skills", "triggers": [], "description": "Use when managing Context7 CLI skills with npx ctx7 (search, install, list, remove, info)."},

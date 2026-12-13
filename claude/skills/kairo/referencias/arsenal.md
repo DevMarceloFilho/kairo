@@ -7,6 +7,7 @@ Instalação: `npx skills add <repo>` (skills) ou config de MCP (MCPs).
 |---|---|---|
 | Design | todo site antes de entregar: tirar a "cara de IA" | Taste (`Leonxlnx/taste-skill`), Impeccable (`pbakaus/impeccable`) |
 | Design | escolher paleta, fonte e padrão de UI por nicho | UI UX Pro Max (`nextlevelbuilder/ui-ux-pro-max-skill`) |
+| Cores | teoria a fundo: espaços de cor, APCA, gradientes, nomes | Color Expert (`meodai/skill.color-expert`) |
 | Qualidade | abrir o site, clicar, tirar print, testar celular | Playwright MCP (`microsoft/playwright-mcp`) |
 | Clientes | lista de negócios locais sem site ou com site ruim | Google Maps Scraper Kit (`Mahanalcoach/google-maps-scraper-kit`) |
 | Clientes | oferta irresistível, preço, garantia | Hormozi Skills (`alexsmedile/hormozi-skills`) |

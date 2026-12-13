@@ -40,7 +40,7 @@ Não é uma skill só: são as regras do `KAIRO.md` (buscar antes de abrir, não
 | SEO, aparecer no Google ou no ChatGPT | `site` → `referencias/seguranca-seo.md` + Arsenal (SEO) |
 | lista de clientes, Google Maps, leads | `vender-sites` + Arsenal (Clientes) |
 | "cara de IA", visual genérico, texto robótico | Arsenal (Design / Humanizer) |
-| cores, paleta, cor do botão | `site` → `referencias/cores-60-30-10.md` |
+| cores, paleta, estudo de cores, cor da marca, contraste, tema escuro | `estudo-de-cores` (+ `color-palette` para escalas) |
 | lento, Lighthouse, desempenho | `performance-optimization` |
 | testar no navegador, console, erro visual | `browser-testing-with-devtools` |
 | ideia vaga, "não sei o que quero" | `interview-me` ou `idea-refine` |
