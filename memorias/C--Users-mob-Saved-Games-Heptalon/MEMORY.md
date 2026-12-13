@@ -1,2 +1,0 @@
-- [Idioma: sempre português](idioma-portugues.md) — inclusive mensagens de progresso e descrições de comandos
-- [Game Studios recusado](game-studios-recusado.md) — focado em navegador; procurar ferramentas específicas de Godot

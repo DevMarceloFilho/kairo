@@ -1,5 +1,6 @@
 {"skills": [
   {"name": "api-and-interface-design", "triggers": [], "description": "Guides stable API and interface design. Use when designing APIs, module boundaries, or any …"},
+  {"name": "blindagem-site", "triggers": [], "description": "Portão de segurança de todo site antes de publicar e depois, com teste automático."},
   {"name": "browser-testing-with-devtools", "triggers": [], "description": "Tests in real browsers via Chrome DevTools MCP. Use when building or debugging anything …"},
   {"name": "ci-cd-and-automation", "triggers": [], "description": "Automates CI/CD pipeline setup. Use when setting up or modifying build and deployment pipelines. …"},
   {"name": "code-review-and-quality", "triggers": [], "description": "Conducts multi-axis code review. Use before merging any change. Use when reviewing code written …"},
@@ -19,6 +20,8 @@
   {"name": "idea-refine", "triggers": [], "description": "Refines raw ideas into sharp, actionable concepts through structured divergent and convergent thinking. Use …"},
   {"name": "incremental-implementation", "triggers": [], "description": "Delivers changes incrementally in thin, verifiable slices. Use when implementing any feature or change …"},
   {"name": "interview-me", "triggers": [], "description": "Extracts what the user actually wants instead of what they think they should want. …"},
+  {"name": "kairo", "triggers": [], "description": "Use em toda conversa: lê o pedido e aciona as skills certas do Kairo."},
+  {"name": "mega-site", "triggers": [], "description": "Site cinematográfico de produto ou marca, contado pela rolagem, com imagens e vídeo de IA."},
   {"name": "mundo-vivo", "triggers": ["mundo vivo", "vetor chapado", "estilo explicativo colorido", "video explicativo animado", "modelo lindo", "estilo capivara"], "description": "Vídeo explicativo em vetor chapado, colorido e vivo; motor próprio sem custo."},
   {"name": "neural-graph-sync", "triggers": ["/neural-graph-sync", "registrar decisão", "registrar projeto", "nova skill", "atualizar grafo", "rede neural", "memória", "obsidian"], "description": "Registra projetos, decisões e skills no vault com wiki-links bidirecionais."},
   {"name": "observability-and-instrumentation", "triggers": [], "description": "Instruments code so production behavior is visible and diagnosable. Use when adding logging, metrics, …"},
@@ -26,6 +29,8 @@
   {"name": "planning-and-task-breakdown", "triggers": [], "description": "Breaks work into ordered tasks. Use when you have a spec or clear requirements …"},
   {"name": "security-and-hardening", "triggers": [], "description": "Hardens code against vulnerabilities. Use when auditing an input handler for vulnerabilities, when handling …"},
   {"name": "shipping-and-launch", "triggers": [], "description": "Prepares production launches. Use when preparing to deploy to production, or when asking what …"},
+  {"name": "site", "triggers": [], "description": "Ponto de partida de qualquer site: modo, stack, segurança e publicação."},
+  {"name": "site-de-impacto", "triggers": [], "description": "Refaz um site inteiro e entrega uma página que para o dedo de quem …"},
   {"name": "skill-hunter", "triggers": ["/skill-hunter", "falta ferramenta", "sem skill adequada", "procurar mcp", "procurar skill", "instalar mcp", "nova capacidade"], "description": "Pesquisa servidores MCP e skills na web, resume e pede aprovação antes de instalar."},
   {"name": "source-driven-development", "triggers": [], "description": "Grounds every implementation decision in official documentation. Use when you want to verify an …"},
   {"name": "spec-driven-development", "triggers": [], "description": "Creates specs before coding. Use when starting a new project, feature, or significant change …"},
@@ -46,5 +51,6 @@
   {"name": "threejs-textures", "triggers": [], "description": "Three.js textures: image loading, color spaces, UV channels and transforms, texture types from canvas …"},
   {"name": "traco-de-vela", "triggers": ["traço de vela", "traco de vela", "estilo vela", "estilo do apagão", "desenho 2d de terror", "historia narrada 2d"], "description": "Terror narrado em desenho 2D à luz de vela, motor próprio, sem custo."},
   {"name": "using-agent-skills", "triggers": [], "description": "Discovers and invokes agent skills. Use when starting a session, or when you need …"},
+  {"name": "vender-sites", "triggers": [], "description": "Achar clientes, abordar, apresentar, precificar e manter recorrência na venda de sites."},
   {"name": "visual-canvas", "triggers": ["/visual-canvas", "canvas", "fluxograma", "diagrama", "mapa mental", "desenhar arquitetura", "quadro visual"], "description": "Gera arquivos .canvas do Obsidian para fluxogramas, arquiteturas e mapas mentais."}
 ]}

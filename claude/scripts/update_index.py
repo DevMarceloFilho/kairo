@@ -6,7 +6,7 @@ Uso:
   python update_index.py --check    # sai com 1 se o índice estiver desatualizado
   python update_index.py --hook     # modo hook: lê o evento em stdin, só age em SKILL.md
 
-Skills gerenciadas pelo Jarvis (com campo `triggers`) são rejeitadas se a
+Skills gerenciadas pelo Kairo (com campo `triggers`) são rejeitadas se a
 descrição passar de 15 palavras. Skills de terceiros (sem `triggers`) entram
 no índice com a descrição cortada em 15 palavras.
 """

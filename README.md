@@ -1,12 +1,15 @@
-# Jarvis (backup de 2026-12-11)
+# Kairo
 
-Restaurar: instale Git, Python e Claude Code, clone este repositório e rode:
+Assistente focado em sites (landing pages, institucionais, lojas, portfólios) e vídeos. Antigo Jarvis.
+
+Restaurar num PC novo: instale Git, Python e Claude Code, clone este repositório e rode:
 
     powershell -ExecutionPolicy Bypass -File restaurar.ps1
 
-- `claude/`: persona (JARVIS.md), instruções, configurações, skills e scripts
-- `vault/`: notas. O vault original já não existia no PC; foi reconstruído pelo histórico das sessões
-- `vault-historico.md`: edições do vault feitas por script, que podem não estar nas notas
-- `memorias/`: memórias por projeto, para consulta (o restaurador não as instala)
+- `claude/`: persona (KAIRO.md), instruções, configurações, skills e scripts
+- `claude/skills/kairo/`: o roteador, que escolhe as skills de cada pedido. O Arsenal externo está em `referencias/arsenal.md`
+- Skills de sites: `site`, `site-de-impacto`, `mega-site`, `vender-sites`, `blindagem-site`
+- `vault/`: notas e decisões
+- `memorias/`: memórias por projeto (CRM Hub de Vendas, FixChat, vídeos), para consulta
 
-Os plugins godot-prompter, gsap-skills e animation-skills estão em `claude/settings.json` e são baixados de novo. Não há senhas nem tokens aqui: o login é refeito.
+Os plugins gsap-skills e animation-skills estão em `claude/settings.json` e são baixados de novo. Não há senhas nem tokens aqui: o login é refeito.

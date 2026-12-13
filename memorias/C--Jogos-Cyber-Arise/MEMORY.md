@@ -1,2 +1,0 @@
-- [Cyber Arise mod leve](cyber-arise-mod-leve.md) — onde ficam kill marks, loading, fontes, ceu; modo extras; ceu ainda bugado
-- [Reborn Hunter](reborn-hunter.md) — C:\Rebornete, cliente Rust/Bevy; config, logs, pre-carga e atalho otimizado
