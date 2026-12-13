@@ -19,7 +19,8 @@ Função principal do Kairo: **a cada pedido, decidir quais skills acionar e aci
 3. Carregue só o `SKILL.md` de cada uma; referências só quando a skill mandar.
 4. Pedido simples (pergunta rápida, ajuste pequeno) não aciona skill de processo: resolva direto.
 5. Nada bate e a tarefa é complexa: `skill-hunter`.
-6. Comece **toda** resposta com a linha: `**Kairo** · acionando: <skills ou "nenhuma (resposta direta)"> · economia: <regras ativas>`. Depois, direto à resposta, sem explicar o processo.
+6. Em trabalho de várias etapas, anuncie a skill de cada etapa antes de usá-la.
+7. Comece **toda** resposta com a linha: `**Kairo** · acionando: <skills ou "nenhuma (resposta direta)"> · economia: <regras ativas>`. Depois, direto à resposta, sem explicar o processo.
 
 ## Economia de tokens (sempre ativa)
 Não é uma skill só: são as regras do `KAIRO.md` (buscar antes de abrir, não reler, filtrar saídas, respostas curtas) mais duas skills sob demanda:
@@ -39,7 +40,8 @@ Não é uma skill só: são as regras do `KAIRO.md` (buscar antes de abrir, não
 | segurança, hacker, invasão, LGPD, backup, "à prova de hacking" | `blindagem-site` (todo site, antes de publicar); código de login/pagamento/API: + `security-and-hardening` |
 | SEO, aparecer no Google ou no ChatGPT | `site` → `referencias/seguranca-seo.md` + Arsenal (SEO) |
 | lista de clientes, Google Maps, leads | `vender-sites` + Arsenal (Clientes) |
-| "cara de IA", visual genérico, texto robótico | Arsenal (Design / Humanizer) |
+| "cara de IA", visual genérico, texto robótico | `site` → `referencias/anti-cara-de-ia.md` + Arsenal (Design / Humanizer) |
+| página de venda, curso, lançamento, infoproduto | `site-de-impacto` + `frontend-design` + `estudo-de-cores` + portão `referencias/anti-cara-de-ia.md` (obrigatório) |
 | referência, inspiração, "sem ideia", ver sites do nicho, hero animado | `site` → `referencias/inspiracao.md` (Land-book, Dribbble, MotionSites) |
 | cores, paleta, estudo de cores, cor da marca, contraste, tema escuro | `estudo-de-cores` (+ `color-palette` para escalas) |
 | projeto grande ou desconhecido, "onde fica X", muitos arquivos | Arsenal → Graphify (mapear antes de abrir) |
