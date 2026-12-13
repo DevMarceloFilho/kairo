@@ -24,6 +24,7 @@
   {"name": "git-workflow-and-versioning", "triggers": [], "description": "Structures git workflow practices. Use when making any code change. Use when committing, branching, …"},
   {"name": "graphite", "triggers": [], "description": "Drive the Graphite CLI (`gt`) for stacked pull-request workflows. Use when the user works …"},
   {"name": "hypit", "triggers": ["/hypit", "hypit", "svml", "svrun", "clonar vídeo", "vídeo de referência", "vídeo ugc", "vídeo com apresentador ia"], "description": "Dirige e produz vídeos com Hypit (mídia gerada, componentes SVML, vídeo de referência)."},
+  {"name": "icon-design", "triggers": [], "description": ">"},
   {"name": "idea-refine", "triggers": [], "description": "Refines raw ideas into sharp, actionable concepts through structured divergent and convergent thinking. Use …"},
   {"name": "improve-animations", "triggers": [], "description": "Survey a codebase's animation and motion code as a senior motion advisor, then produce …"},
   {"name": "incremental-implementation", "triggers": [], "description": "Delivers changes incrementally in thin, verifiable slices. Use when implementing any feature or change …"},

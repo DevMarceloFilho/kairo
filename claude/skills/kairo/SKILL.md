@@ -47,6 +47,7 @@ Não é uma skill só: são as regras do `KAIRO.md` (buscar antes de abrir, não
 | site nível Higgsfield/Scrolltide/MotionSites, 3D, objeto que se transforma | `mega-site` → `referencias/metodo-sites-premium.md` (ativos primeiro, PROMPT-SITE.md exato, um objeto atravessando a página) |
 | página de venda, curso, lançamento, infoproduto | `site-de-impacto` + `frontend-design` + `estudo-de-cores` + portão `referencias/anti-cara-de-ia.md` (obrigatório) |
 | referência, inspiração, "sem ideia", ver sites do nicho, hero animado | `site` → `referencias/inspiracao.md` (Land-book, Dribbble, MotionSites) |
+| ícone, ícones, SVG, conjunto de ícones, ícone animado, "tirar emoji" | `icon-design` |
 | cores, paleta, estudo de cores, cor da marca, contraste, tema escuro | `estudo-de-cores` (+ `color-palette` para escalas) |
 | projeto grande ou desconhecido, "onde fica X", muitos arquivos | Arsenal → Graphify (mapear antes de abrir) |
 | código inchado, simplificar, site pesado | `code-simplification` + Arsenal → Ponytail |
